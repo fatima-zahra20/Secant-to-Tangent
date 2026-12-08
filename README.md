@@ -4,7 +4,7 @@ A concise, visual exploration of how the slope of a curve leads directly to grad
 
 ## What's Inside
 
-1. **Secant to Tangent (1st Derivative):** Approximating the instantaneous slope of a curve numerically as $\Delta x \to 0$ and comparing it to the analytical derivative.
+1. **Secant to Tangent (1st Derivative):** Approximating the instantaneous slope of a curve numerically as Delta x -> 0 and comparing it to the analytical derivative.
 
 2. **Concavity & Inflection (2nd Derivative):** Visualizing how the second derivative reveals curvature and turning behavior.
 
