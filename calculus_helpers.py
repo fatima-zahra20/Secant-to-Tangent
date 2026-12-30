@@ -9,3 +9,11 @@ def deriv_and_rmin(f, x_grid, h=1e-6):
   rmin_y = f(rmin_x)
 
   return df, rmin_x, rmin_y
+
+
+def integral_area(x, y):
+  x = np.asarray(x, dtype=float)
+  y = np.asarray(y, dtype=float)
+  dx = np.diff(x)
+  avg_y = 0.5 * (y[:-1] + y[1:])
+  return float(np.sum(avg_y * dx))
